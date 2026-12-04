@@ -1,0 +1,4191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2776887184091809085
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5532323706992477562}
+  m_Layer: 0
+  m_Name: Glaicer Pattern Pattern
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &5532323706992477562
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2776887184091809085}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4970795060303117005}
+  - {fileID: 5675010576114826337}
+  - {fileID: 1345760162501488782}
+  - {fileID: 3503151531168876031}
+  - {fileID: 1040196059219270134}
+  - {fileID: 473702715406196468}
+  - {fileID: 8614820434403085916}
+  - {fileID: 69373169919106731}
+  - {fileID: 8132244673657424224}
+  - {fileID: 2432525537631474619}
+  - {fileID: 2914203597505558500}
+  - {fileID: 5537973020332183565}
+  - {fileID: 6571967827428148294}
+  - {fileID: 7643764822123178900}
+  - {fileID: 2728922011008728493}
+  - {fileID: 2500550072689468667}
+  - {fileID: 1244102243196746766}
+  - {fileID: 1458121103972333203}
+  - {fileID: 167109614402126527}
+  - {fileID: 5126895283472711289}
+  - {fileID: 7352961185505473665}
+  - {fileID: 4963396520715637309}
+  - {fileID: 3779127328749449795}
+  - {fileID: 779647219514572838}
+  - {fileID: 8144201843284749084}
+  - {fileID: 1870843886102029514}
+  - {fileID: 5326678791051930801}
+  - {fileID: 9030843718861148911}
+  - {fileID: 4721468016175977272}
+  - {fileID: 5358755448563937222}
+  - {fileID: 1246367028180443279}
+  - {fileID: 8770639519297271483}
+  - {fileID: 7136335750792868480}
+  - {fileID: 5716442187637754342}
+  - {fileID: 8724224162731323919}
+  - {fileID: 9012692733288551503}
+  - {fileID: 7823190794072567419}
+  - {fileID: 5064027295459437165}
+  - {fileID: 7738017875417792091}
+  - {fileID: 5929653160933386108}
+  - {fileID: 4882483416265484209}
+  - {fileID: 6182400616567870368}
+  - {fileID: 1685183450789234977}
+  - {fileID: 1688058005860893046}
+  - {fileID: 2478117845022011992}
+  - {fileID: 3720133165987440620}
+  - {fileID: 2643651137658641591}
+  - {fileID: 7526926190979444640}
+  - {fileID: 5130490677415959899}
+  - {fileID: 5449513145610350742}
+  - {fileID: 3569667875963527826}
+  - {fileID: 6531024027064595461}
+  - {fileID: 3753917964448946404}
+  - {fileID: 794421783736435494}
+  - {fileID: 7530086566252068129}
+  - {fileID: 7049074368459935069}
+  - {fileID: 1369305069992401208}
+  - {fileID: 1172458134729455038}
+  - {fileID: 1810957247492184056}
+  - {fileID: 1069562110710005131}
+  - {fileID: 1799948322743707006}
+  - {fileID: 1353157419734606287}
+  - {fileID: 7494414150384835941}
+  - {fileID: 9070588182293168438}
+  - {fileID: 882746334490668669}
+  - {fileID: 8018806519093747293}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &510043250274815
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -39.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (58)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1870843886102029514 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 510043250274815}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &60391217583801037
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -20
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 25.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (41)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1810957247492184056 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 60391217583801037}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &75978508750352459
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -23.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 15.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (47)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1799948322743707006 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 75978508750352459}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &627316590619142459
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -23.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (52)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1244102243196746766 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 627316590619142459}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &629555408497178042
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 31.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (22)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1246367028180443279 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 629555408497178042}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &698679225183559819
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 37.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (15)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1172458134729455038 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 698679225183559819}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &790349639682083853
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 35.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (13)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1369305069992401208 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 790349639682083853}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &806211380421407994
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -34
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (12)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1353157419734606287 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 806211380421407994}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &818041905040844219
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -29.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (10)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1345760162501488782 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 818041905040844219}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &993910204776539046
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 17.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -25.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (63)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1458121103972333203 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 993910204776539046}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1050926477127375892
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -38.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (24)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1685183450789234977 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1050926477127375892}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1052279544259925059
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -16
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -40.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (14)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1688058005860893046 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1052279544259925059}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1364879981643257363
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 35.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 23.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (35)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &794421783736435494 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1364879981643257363}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1379931590579950867
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &779647219514572838 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1379931590579950867}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1564851777726724936
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -26.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (26)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &882746334490668669 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1564851777726724936}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1666477449531369662
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -21.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (27)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1069562110710005131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1666477449531369662}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1700348236668374211
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 33.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.29906413
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.95423305
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -214.803
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (37)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &1040196059219270134 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1700348236668374211}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1801769688639376286
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.8662252
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -35.22415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.22463493
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.974443
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -154.037
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &69373169919106731 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1801769688639376286}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1992539595579840394
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 13.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -35.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (36)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &167109614402126527 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 1992539595579840394}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2262411645999287233
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.91927
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 18.406485
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.29906413
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.95423305
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -214.803
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (42)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &473702715406196468 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 2262411645999287233}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2917593131320866727
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 39.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -14.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (29)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &3569667875963527826 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 2917593131320866727}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2984457988007121098
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -26.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &3503151531168876031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 2984457988007121098}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3051131693672346329
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -31.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (49)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &3720133165987440620 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 3051131693672346329}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3280156769682646902
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (21)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &3779127328749449795 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 3280156769682646902}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3310080874216541649
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 35.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (40)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &3753917964448946404 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 3310080874216541649}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3568550478330061521
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 16.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 30.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (28)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2914203597505558500 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 3568550478330061521}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4050227471965292174
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.29906413
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.95423305
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -214.803
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (32)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2432525537631474619 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4050227471965292174}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4270785124572443086
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -35.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (59)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2500550072689468667 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4270785124572443086}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4292869940920575853
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -43.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -14.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (25)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2478117845022011992 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4292869940920575853}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4334795351605733528
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -28.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -27.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (62)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2728922011008728493 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4334795351605733528}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4415638458335316354
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -41
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (46)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &2643651137658641591 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4415638458335316354}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4810702642977476979
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -27.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 22.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (48)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &6571967827428148294 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4810702642977476979}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4851932351798436144
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &6531024027064595461 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 4851932351798436144}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5457519807440548425
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -30.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -5.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (39)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5929653160933386108 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 5457519807440548425}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5493003830691694229
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -35
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -33.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (17)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &6182400616567870368 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 5493003830691694229}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5772338571186010500
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -24.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -13.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (38)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5326678791051930801 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 5772338571186010500}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5933442132676126115
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -28
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (20)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5449513145610350742 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 5933442132676126115}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6028423019519916787
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 23.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 32.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (51)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5358755448563937222 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6028423019519916787}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6137711835673707832
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (45)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5537973020332183565 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6137711835673707832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6243040879865928915
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 29.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (33)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5716442187637754342 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6243040879865928915}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6284471424098412884
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 29.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (54)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5675010576114826337 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6284471424098412884}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6372975409895278093
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -41.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (19)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &4721468016175977272 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6372975409895278093}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6500187089574785668
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -20.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -32.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (64)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &4882483416265484209 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6500187089574785668}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6704895293263982584
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 27.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (53)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &4970795060303117005 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6704895293263982584}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6707790232151410440
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (34)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &4963396520715637309 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6707790232151410440}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6828714245862377582
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 20.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -34.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5130490677415959899 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6828714245862377582}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6832305208464649036
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -28.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (50)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5126895283472711289 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6832305208464649036}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6895103960536842072
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -44.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (56)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &5064027295459437165 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6895103960536842072}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6935771399107994510
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 36.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (44)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8770639519297271483 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6935771399107994510}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6982258225012336442
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 39.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (55)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8724224162731323919 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 6982258225012336442}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7212073483849880579
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -31.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 29.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &9070588182293168438 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7212073483849880579}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7251743146128394202
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -36.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -11.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (60)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &9030843718861148911 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7251743146128394202}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7270174506096427386
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -39.126205
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.27154
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (11)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &9012692733288551503 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7270174506096427386}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7561923203166354985
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8144201843284749084 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7561923203166354985}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7578665413051669589
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 28.438486
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -9.958923
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.29906413
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.95423305
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -214.803
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8132244673657424224 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7578665413051669589}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7960852249013214057
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -18.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.22463493
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.974443
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -154.037
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8614820434403085916 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 7960852249013214057}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8176109950615365652
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 28.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (23)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7530086566252068129 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8176109950615365652}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8179203254605576853
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -40.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (30)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7526926190979444640 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8179203254605576853}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8211993472711477328
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -33.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 15.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (31)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7494414150384835941 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8211993472711477328}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8256693753531886446
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -47.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 18.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (18)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7738017875417792091 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8256693753531886446}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8350596065834401441
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -32.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -17.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (57)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7643764822123178900 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8350596065834401441}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8459681976152963918
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -38.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (65)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7823190794072567419 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8459681976152963918}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8556799094108539752
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 27.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (61)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &8018806519093747293 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8556799094108539752}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8657056142273255528
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 28.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 24.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7049074368459935069 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8657056142273255528}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8862528769009641397
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -21.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (16)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7136335750792868480 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 8862528769009641397}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9222714829731258804
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5532323706992477562}
+    m_Modifications:
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 32.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.9114575
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.4113944
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -311.415
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2865515190666654378, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+      propertyPath: m_Name
+      value: Glacier Tree (43)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+--- !u!4 &7352961185505473665 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1871066955735242037, guid: 62196eefd3c31984abd8fc7b891e6c2a, type: 3}
+  m_PrefabInstance: {fileID: 9222714829731258804}
+  m_PrefabAsset: {fileID: 0}
