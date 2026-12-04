@@ -3,22 +3,42 @@ using UnityEngine;
 
 public class Coin : MonoBehaviour
 {
+    [Header("Score & Audio")]
     [SerializeField] private AudioClip sfxClip;
     [SerializeField] private int value = 1;
-    [SerializeField] private float rotSpeed = 2;
+
+    [Header("Arithmetic Motion (No Animator / No Clip)")]
+    [SerializeField] private Transform visual;
+    [SerializeField] private float degreesPerSecond = 90f;
+    [SerializeField] private float bobHeight = 0.12f;
+    [SerializeField] private float bobSpeed = 1.5f;
+    [SerializeField] private float bobPhase = 0f;
 
     [Header("Pop In")]
     [SerializeField] private float popDuration = 0.35f;
     [SerializeField] private float maxStartDelay = 0.2f;
 
     private Vector3 _targetScale;
+    private Vector3 _visualBasePos;
     private Collider _collider;
     private bool _cached;
+
+    public void SetBobPhase(float phaseRadians)
+    {
+        bobPhase = phaseRadians;
+    }
 
     private void Awake()
     {
         _targetScale = transform.localScale;
         _collider = GetComponent<Collider>();
+
+        if (visual == null)
+        {
+            visual = transform.childCount > 0 ? transform.GetChild(0) : transform;
+        }
+
+        _visualBasePos = visual.localPosition;
         _cached = true;
     }
 
@@ -30,7 +50,11 @@ public class Coin : MonoBehaviour
 
     private void Update()
     {
-        transform.Rotate(Vector3.up, rotSpeed * Time.deltaTime);
+        transform.Rotate(0f, degreesPerSecond * Time.deltaTime, 0f, Space.Self);
+        float bob = Mathf.Sin(Time.time * bobSpeed * 2f * Mathf.PI + bobPhase) * bobHeight;
+        Vector3 pos = _visualBasePos;
+        pos.y += bob;
+        visual.localPosition = pos;
     }
 
     private IEnumerator PopIn()

@@ -82,7 +82,11 @@ public class Spawner : MonoBehaviour
 
         if (foundValidPosition)
         {
-            Instantiate(coinToSpawn, spawnPos, Quaternion.identity, transform);
+            GameObject spawned = Instantiate(coinToSpawn, spawnPos, Quaternion.identity, transform);
+            if (spawned.TryGetComponent(out Coin coin))
+            {
+                coin.SetBobPhase(_totalSpawnedCoins * 1.1f);
+            }
         }
         else
         {

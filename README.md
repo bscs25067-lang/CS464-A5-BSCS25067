@@ -20,16 +20,16 @@
 
 | | Value | Why |
 |---|---|---|
-| Clips · swing | [Door_Open, Door_Close reversed] · [0.6 s] · [92°] | |
-| The curve | [an ease with a small overshoot: 68.7° at 0.15 s, peak 96.9° at 0.38 s] | |
-| Close delay · range | [1.5 s] · [3 m] | |
-| Blend · exit time | [0.08 s] · [at a clip's end only] | |
-| Animation Events | [Door_Open 0.02 s door-open] · [Door_Close 0.58 s door-shut] | |
+| Clips · swing | `Door_Open`, `Door_Close` (keys reversed) · `0.6 s` (36 frames) · `92°` | `0.6 s` feels responsive without delaying a rolling player, `92°` clears the frame past perpendicular so the open leaf reads clearly, and reversing `Door_Open` gives symmetric closing motion from one authored curve. |
+| The curve | Front-loaded ease with `4.9°` overshoot: `68.7°` at `0.15 s`, `94.3°` at `0.30 s`, peak `96.9°` at `0.38 s`, settles to `92°` at `0.60 s` | Covering `75%` of the swing in the first `0.15 s` makes latch release feel snappy, while peaking `4.9°` past `92°` at `0.38 s` before settling adds physical hinge momentum instead of a robotic linear stop. |
+| Close delay · range | `1.5 s` · `3 m` | A `3 m` interaction radius lets the ball press `E` comfortably without hitting the posts, and waiting `1.5 s` after leaving `3 m` gives enough time to roll cleanly through before closing. |
+| Blend · exit time | `0.08 s` · Has Exit Time at a clip's end only (`Opening→Open`, `Closing→Closed` at `1.0`) | No Exit Time on `Closed→Opening` and `Open→Closing` makes input react immediately with a soft `0.08 s` blend, while Exit Time `1.0` at clip end guarantees the `0.58 s` shut event and `92°` settle complete first. |
+| Animation Events | `Door_Open` `0.02 s` `"door-open"` · `Door_Close` `0.58 s` `"door-shut"` | Firing `"door-open"` at `0.02 s` (frame 1) syncs the unlatch click as motion starts, and `"door-shut"` at `0.58 s` (frame 35) lands the thud on the exact frame the panel meets the doorframe rather than early in C#. |
 ## The pickup
 
 | Spin · bob | Phase across a row | Pooled | Why |
 |---|---|---|---|
-| [90° a second] · [0.12 m at 1.5 bobs a second] | [bobPhase 0, 1.1, 2.2 … (radians)] | [pooled, 12 prewarmed] | [why] |
+| `90°` a second · `0.12 m` at `1.5` bobs a second | `bobPhase` `0, 1.1, 2.2, 3.3, 4.4` (radians) | pooled, `12` prewarmed | `90°/s * Time.deltaTime` gives one frame-rate-independent turn every `4.0 s` with zero Animator overhead, a `0.12 m` sine wave at `1.5 Hz` reverses smoothly in 5 lines of `Update`, `1.1 rad` steps turn rows into a readable wave, and pooling `12` coins removes runtime GC spikes. |
 ## The frame, in a development build
 
 | Reading | Before | After | Cause |
@@ -41,7 +41,7 @@
 ## Answers
 
 1. **Which mode my sun and one lamp use, and what that costs me:** My Directional sun uses Realtime mode with soft shadows because `LevelLighting` sets its colour and intensity in `Awake()` and `LevelIntro` ramps it from zero in `Start()`, whereas a Mixed sun would keep stale baked bounce during the sunrise. That costs cascaded shadow-map draws every frame. Conversely, Level 4's `8 m` goal lamp uses Baked mode with Light Probes: it costs zero runtime lighting or shadow passes, paying only lightmap memory and offline bake time.
-2. **What my Animator Controller's parameter does, and why the swing is not in the script:** [answer]
+2. **What my Animator Controller's parameter does, and why the swing is not in the script:** My Animator Controller exposes one `bool` parameter, `Open`, hashed once via `Animator.StringToHash("Open")` and written only inside `DoorController.SetOpen(bool)`. The script decides *when* state changes happen (pressing `E` within `3 m`, leaving range for `1.5 s`, or `LevelIntro`), while the controller owns *how* the hinge moves. Keeping the `92°` swing, `96.9°` overshoot curve, `0.08 s` blends, and frame-exact audio events inside clips lets me tune timing visually without recompiling C#.
 3. **What allocated in my Update, and what the fix was:** [answer]
 4. **My worst frame before the fix: what it was, what caused it, what it became:** [answer]
 5. **What I cut, and why (Part D):** [one piece of polish left out on purpose, not one of Parts A–C, and the reason.]
