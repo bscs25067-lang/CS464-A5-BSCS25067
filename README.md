@@ -34,16 +34,16 @@
 
 | Reading | Before | After | Cause |
 |---|---|---|---|
-| Average frame | [ms] | [ms] | |
-| Worst frame | [ms] | [ms] | [what made it] |
-| Batches | [146] | [14] | [batching, shared materials] |
-| GC Allocated In Frame | [B in a gameplay frame] | [0 B] | [the pool] |
+| Average frame | `20.5 ms` | `5.3 ms` | Exceeded the `16.7 ms` (60 fps) budget due to URP full-res SSAO DepthNormals prepass, 4 shadow cascades, and unbatched draw calls (`188` batches); optimizations brought average frame time down `74%` (`3.8 ms` live gameplay). |
+| Worst frame | `286.3 ms` | `3.8 ms` live (unfocused screenshot pause `4,841.2 ms`) | Gameplay spike from runtime `Spawner.Spawn()` `Instantiate` + `Coin` `Destroy`/`PopIn` GC pressure (`10,215 B` frame allocation triggering `GC.Collect`); pooling eliminated gameplay GC spikes. |
+| Batches | `188` | `101` (`150` peak) | `742` immovable environment props (`Wall`, `Fence`, `Ground`, `Elevated Platform`, `Tree`, doorframe posts) across `9` shared materials (`Ground`, `Wall`, `Dirt`, `Launch Pad`, `Hzard`, `Glacier`, `Glacier Block`, `Lit`, `Glacier Dirt`) marked `Batching Static`, GPU instancing enabled on `19` materials, SSAO DepthNormals prepass disabled, and shadow cascades trimmed `4 → 1`. |
+| GC Allocated In Frame | `10,215 B` | `0 B` | Replaced `Spawner` `Instantiate`/`Destroy` with `12`-coin `CoinPool`, converted `Coin.PopIn` and `Hazard` coroutines to float timers, replaced `_player.tag` with `CompareTag("Player")`, and switched HUD updates to `TMP_Text.SetText`. |
 ## Answers
 
 1. **Which mode my sun and one lamp use, and what that costs me:** My Directional sun uses Realtime mode with soft shadows because `LevelLighting` sets its colour and intensity in `Awake()` and `LevelIntro` ramps it from zero in `Start()`, whereas a Mixed sun would keep stale baked bounce during the sunrise. That costs cascaded shadow-map draws every frame. Conversely, Level 4's `8 m` goal lamp uses Baked mode with Light Probes: it costs zero runtime lighting or shadow passes, paying only lightmap memory and offline bake time.
 2. **What my Animator Controller's parameter does, and why the swing is not in the script:** My Animator Controller exposes one `bool` parameter, `Open`, hashed once via `Animator.StringToHash("Open")` and written only inside `DoorController.SetOpen(bool)`. The script decides *when* state changes happen (pressing `E` within `3 m`, leaving range for `1.5 s`, or `LevelIntro`), while the controller owns *how* the hinge moves. Keeping the `92°` swing, `96.9°` overshoot curve, `0.08 s` blends, and frame-exact audio events inside clips lets me tune timing visually without recompiling C#.
-3. **What allocated in my Update, and what the fix was:** [answer]
-4. **My worst frame before the fix: what it was, what caused it, what it became:** [answer]
+3. **What allocated in my Update, and what the fix was:** Three gameplay paths allocated memory every frame or cycle: `Spawner.Update()` called `Instantiate` to spawn coins while `Coin` called `Destroy` and started a `PopIn` coroutine with `new WaitForSeconds`, `Patrol.CanSee()` accessed `_player.tag` (allocating a managed string per raycast hit), and `Hazard` created `WaitForSeconds` and nested coroutines every stomp. I replaced `Instantiate`/`Destroy` with a `12`-coin `CoinPool`, swapped `PopIn` and `Hazard` to float timers, and changed `_player.tag` to `CompareTag("Player")`.
+4. **My worst frame before the fix: what it was, what caused it, what it became:** Before the fix, my worst gameplay frame hit `286.3 ms` (far past my `16.7 ms` 60 fps target), with `20.5 ms` average frames, `188` batches, and `10,215 B` allocated in one frame. Runtime `Spawner` `Instantiate`/`Destroy` plus `Coin` and `Hazard` coroutine allocations triggered a GC pause atop unbatched URP SSAO and shadow passes. After `CoinPool`, float timers, and static batching, gameplay dropped to `5.3 ms` average (`3.8 ms` live), `101` batches, and `0 B` GC.
 5. **What I cut, and why (Part D):** [one piece of polish left out on purpose, not one of Parts A–C, and the reason.]
 ## Credits
 

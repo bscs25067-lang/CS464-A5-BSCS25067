@@ -23,6 +23,6 @@ public class PowerUp : MonoBehaviour
         else
             other.GetComponent<Health>().SetShield(true, duration);
 
-        Destroy(gameObject);
+        gameObject.SetActive(false);
     }
 }

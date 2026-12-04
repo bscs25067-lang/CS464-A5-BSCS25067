@@ -6,6 +6,8 @@ public class Spawner : MonoBehaviour
     [SerializeField] private float playerRadius;
 
     [SerializeField] private GameObject coinPrefab;
+    [SerializeField] private CoinPool coinPool;
+    [SerializeField] private int prewarmCount = 12;
 
     [SerializeField] private int maxCoins;
     [SerializeField] private int areaX;
@@ -20,23 +22,44 @@ public class Spawner : MonoBehaviour
 
     private float _duration;
     private int _totalSpawnedCoins;
+    private float _playerRadiusSqr;
+
+    private void Awake()
+    {
+        _playerRadiusSqr = playerRadius * playerRadius;
+
+        if (coinPool == null)
+        {
+            coinPool = GetComponent<CoinPool>();
+            if (coinPool == null)
+            {
+                coinPool = gameObject.AddComponent<CoinPool>();
+            }
+        }
+    }
 
     private void Start()
     {
-        _duration = 0;
+        _duration = 0f;
         _totalSpawnedCoins = 0;
+
+        if (coinPrefab != null && coinPrefab.TryGetComponent(out Coin prefabCoin))
+        {
+            int targetPrewarm = Mathf.Max(prewarmCount, maxCoins);
+            coinPool.Configure(prefabCoin, targetPrewarm);
+        }
     }
 
     private void Update()
     {
-        if (transform.childCount >= maxCoins) return;
+        if (coinPool == null || coinPool.ActiveCount >= maxCoins) return;
 
         _duration += Time.deltaTime;
 
         if (_duration >= interval)
         {
             PeriodicCoinsSpawn();
-            _duration = 0;
+            _duration = 0f;
         }
     }
 
@@ -46,33 +69,25 @@ public class Spawner : MonoBehaviour
         _totalSpawnedCoins++;
     }
 
-    private void Spawn(GameObject specificCoin = null)
+    private void Spawn()
     {
         Vector3 spawnPos = Vector3.zero;
-        GameObject coinToSpawn = specificCoin == null ? coinPrefab : specificCoin;
-
         int attempts = 0;
         bool foundValidPosition = false;
 
-        // Safety limit of 50 attempts prevents Unity from freezing 
-        // if the player's radius temporarily covers the whole spawn area.
         while (attempts < 50)
         {
             attempts++;
 
-            // 1. Pick a random X and Z relative to the Spawner's position
             float x = Random.Range((float)-areaX, (float)areaX);
             float z = Random.Range((float)-areaY, (float)areaY);
-            Vector3 randomTopPos = transform.position + new Vector3(x, 100f, z); // Start 100 units high
+            Vector3 randomTopPos = transform.position + new Vector3(x, 100f, z);
 
-            // 2. Shoot a raycast straight down to find the platform height
             if (Physics.Raycast(randomTopPos, Vector3.down, out RaycastHit hit, 200f, groundLayer))
             {
-                // Set the spawn position to the hit point + the coin's offset
-                spawnPos = hit.point + new Vector3(0, coinHeightOffset, 0);
+                spawnPos = hit.point + new Vector3(0f, coinHeightOffset, 0f);
 
-                // 3. Check if it's far enough from the player
-                if (Vector3.Distance(spawnPos, player.position) >= playerRadius)
+                if (player == null || (spawnPos - player.position).sqrMagnitude >= _playerRadiusSqr)
                 {
                     foundValidPosition = true;
                     break;
@@ -82,31 +97,24 @@ public class Spawner : MonoBehaviour
 
         if (foundValidPosition)
         {
-            GameObject spawned = Instantiate(coinToSpawn, spawnPos, Quaternion.identity, transform);
-            if (spawned.TryGetComponent(out Coin coin))
+            Coin coin = coinPool.Rent(spawnPos, Quaternion.identity);
+            if (coin != null)
             {
                 coin.SetBobPhase(_totalSpawnedCoins * 1.1f);
             }
         }
-        else
-        {
-            Debug.LogWarning("Spawner skipped a coin: Could not find a valid spot away from the player.");
-        }
     }
 
-    // Draws the green spawn area box when you click the Spawner in the Scene view
     private void OnDrawGizmosSelected()
     {
-        // Draw the Spawn Area Box
-        Gizmos.color = new Color(0, 1, 0, 0.4f); // Semi-transparent green
+        Gizmos.color = new Color(0f, 1f, 0f, 0.4f);
         Vector3 center = transform.position;
-        Vector3 size = new Vector3(areaX * 2, 50f, areaY * 2); // 50f tall just to see it easily
+        Vector3 size = new Vector3(areaX * 2f, 50f, areaY * 2f);
         Gizmos.DrawWireCube(center, size);
 
-        // Draw a red sphere around the player to show the "No Spawn" zone
         if (player != null)
         {
-            Gizmos.color = new Color(1, 0, 0, 0.3f);
+            Gizmos.color = new Color(1f, 0f, 0f, 0.3f);
             Gizmos.DrawWireSphere(player.position, playerRadius);
         }
     }

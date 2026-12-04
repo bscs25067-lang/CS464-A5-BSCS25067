@@ -1503,6 +1503,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5099966120039713665, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
     - target: {fileID: 6901779513938102377, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14.100001
@@ -1546,6 +1550,14 @@ PrefabInstance:
     - target: {fileID: 7750650946413007696, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_Name
       value: Speed Power Up
+      objectReference: {fileID: 0}
+    - target: {fileID: 8379059141981549569, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
+    - target: {fileID: 8934756997953138612, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1690,6 +1702,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5099966120039713665, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
     - target: {fileID: 6901779513938102377, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16.100006
@@ -1733,6 +1749,14 @@ PrefabInstance:
     - target: {fileID: 7750650946413007696, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_Name
       value: Speed Power Up (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8379059141981549569, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
+    - target: {fileID: 8934756997953138612, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2564,6 +2588,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5099966120039713665, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
     - target: {fileID: 6901779513938102377, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.000004
@@ -2607,6 +2635,14 @@ PrefabInstance:
     - target: {fileID: 7750650946413007696, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
       propertyPath: m_Name
       value: Speed Power Up (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8379059141981549569, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
+      objectReference: {fileID: 0}
+    - target: {fileID: 8934756997953138612, guid: 0568df8ff469cef4a808ec7d2b203dd4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483643
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

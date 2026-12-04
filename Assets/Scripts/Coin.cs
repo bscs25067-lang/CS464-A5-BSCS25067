@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 public class Coin : MonoBehaviour
@@ -14,14 +13,25 @@ public class Coin : MonoBehaviour
     [SerializeField] private float bobSpeed = 1.5f;
     [SerializeField] private float bobPhase = 0f;
 
-    [Header("Pop In")]
+    [Header("Pop In (Zero-Allocation Timer)")]
     [SerializeField] private float popDuration = 0.35f;
     [SerializeField] private float maxStartDelay = 0.2f;
 
     private Vector3 _targetScale;
     private Vector3 _visualBasePos;
     private Collider _collider;
+    private CoinPool _pool;
     private bool _cached;
+    private bool _collected;
+
+    private bool _isPopping;
+    private float _popDelay;
+    private float _popElapsed;
+
+    public void BindPool(CoinPool pool)
+    {
+        _pool = pool;
+    }
 
     public void SetBobPhase(float phaseRadians)
     {
@@ -45,7 +55,14 @@ public class Coin : MonoBehaviour
     private void OnEnable()
     {
         if (!_cached) return;
-        StartCoroutine(PopIn());
+
+        _collected = false;
+        _isPopping = true;
+        _popDelay = Random.Range(0f, maxStartDelay);
+        _popElapsed = 0f;
+
+        transform.localScale = Vector3.zero;
+        if (_collider != null) _collider.enabled = false;
     }
 
     private void Update()
@@ -55,28 +72,36 @@ public class Coin : MonoBehaviour
         Vector3 pos = _visualBasePos;
         pos.y += bob;
         visual.localPosition = pos;
+
+        if (_isPopping)
+        {
+            UpdatePopIn();
+        }
     }
 
-    private IEnumerator PopIn()
+    private void UpdatePopIn()
     {
-        transform.localScale = Vector3.zero;
-        if (_collider != null) _collider.enabled = false;
-
-        float delay = Random.Range(0f, maxStartDelay);
-        if (delay > 0f) yield return new WaitForSeconds(delay);
-
-        if (_collider != null) _collider.enabled = true;
-
-        float elapsed = 0f;
-        while (elapsed < popDuration)
+        if (_popDelay > 0f)
         {
-            elapsed += Time.deltaTime;
-            float p = Mathf.Clamp01(elapsed / popDuration);
-            transform.localScale = _targetScale * EaseOutBack(p);
-            yield return null;
+            _popDelay -= Time.deltaTime;
+            if (_popDelay > 0f) return;
         }
 
-        transform.localScale = _targetScale;
+        if (_collider != null && !_collider.enabled)
+        {
+            _collider.enabled = true;
+        }
+
+        _popElapsed += Time.deltaTime;
+        if (_popElapsed >= popDuration)
+        {
+            transform.localScale = _targetScale;
+            _isPopping = false;
+            return;
+        }
+
+        float p = Mathf.Clamp01(_popElapsed / popDuration);
+        transform.localScale = _targetScale * EaseOutBack(p);
     }
 
     private static float EaseOutBack(float x)
@@ -89,11 +114,19 @@ public class Coin : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (_collected || !other.CompareTag("Player")) return;
+        _collected = true;
 
-        GameManager.Instance.AddScore(value);
-        SfxPlayer.Instance.Play(sfxClip);
+        if (GameManager.Instance != null) GameManager.Instance.AddScore(value);
+        if (SfxPlayer.Instance != null) SfxPlayer.Instance.Play(sfxClip);
 
-        Destroy(gameObject);
+        if (_pool != null)
+        {
+            _pool.Return(this);
+        }
+        else
+        {
+            gameObject.SetActive(false);
+        }
     }
 }

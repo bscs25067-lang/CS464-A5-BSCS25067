@@ -38,8 +38,8 @@ public class GameManager : MonoBehaviour
 
     public void UpdateUI()
     {
-        scoreText.text = $"Score: {score} / {targetScore}";
-        livesText.text = $"Lives: {lives}";
+        scoreText.SetText("Score: {0} / {1}", score, targetScore);
+        livesText.SetText("Lives: {0}", lives);
     }
 
     public void PlayerDied()

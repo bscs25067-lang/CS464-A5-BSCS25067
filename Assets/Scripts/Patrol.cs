@@ -83,7 +83,7 @@ public class Patrol : MonoBehaviour
 
         if (Physics.Raycast(rayOrigin, dirToPlayerCenter, out RaycastHit hit, viewDistance))
         {
-            if (hit.collider.CompareTag(_player.tag))
+            if (hit.collider.CompareTag("Player"))
             {
                 _lastPlayerPos = new Vector3(_player.position.x, 0, _player.position.z);
                 return true;

@@ -1,13 +1,19 @@
-using System.Collections;
 using UnityEngine;
 
 public class Hazard : MonoBehaviour
 {
-    [SerializeField] int damage = 1;
-    [SerializeField] float knockback = 6f;
-    [SerializeField] float restTime = 1f, warnTime = 0.7f, strikeTime = 0.4f;
-    [SerializeField] GameObject warning;
-    [SerializeField] GameObject active;
+    private enum CyclePhase
+    {
+        RestAndRecover,
+        Warn,
+        Strike
+    }
+
+    [SerializeField] private int damage = 1;
+    [SerializeField] private float knockback = 6f;
+    [SerializeField] private float restTime = 1f, warnTime = 0.7f, strikeTime = 0.4f;
+    [SerializeField] private GameObject warning;
+    [SerializeField] private GameObject active;
     [SerializeField] private ParticleSystem fx;
 
     [SerializeField] private AudioClip clip;
@@ -21,12 +27,20 @@ public class Hazard : MonoBehaviour
 
     private Vector3 _startLocalPos;
     private Vector3 _slammedLocalPos;
+    private Collider _zone;
 
-    void Awake()
+    private CyclePhase _phase;
+    private float _phaseElapsed;
+    private float _recoverElapsed;
+
+    private void Awake()
     {
         if (stomper == null)
+        {
             stomper = transform;
+        }
 
+        _zone = GetComponent<Collider>();
         _startLocalPos = stomper.localPosition;
         _slammedLocalPos = _startLocalPos - new Vector3(0f, dropDistance, 0f);
 
@@ -39,63 +53,91 @@ public class Hazard : MonoBehaviour
         }
     }
 
-    IEnumerator Start()
+    private void Start()
     {
         if (warning != null) warning.SetActive(false);
         if (active != null) active.SetActive(false);
-
-        Collider zone = GetComponent<Collider>();
-
-        while (true)
-        {
-            zone.enabled = false;
-            if (active != null) active.SetActive(false);
-
-            if (restTime > 0f)
-            {
-                StartCoroutine(MoveStomper(_slammedLocalPos, _startLocalPos, recoverTime, useStompEase:false));
-                yield return new WaitForSeconds(restTime);
-            }
-            else
-            {
-                stomper.localPosition = _startLocalPos;
-            }
-
-            if (warning != null) warning.SetActive(true);
-            yield return new WaitForSeconds(warnTime);
-            if (warning != null) warning.SetActive(false);
-
-            zone.enabled = true;
-            if (active != null) active.SetActive(true);
-
-            yield return StartCoroutine(MoveStomper(_startLocalPos, _slammedLocalPos, strikeTime, true, true));
-        }
+        EnterRestPhase();
     }
 
-    private IEnumerator MoveStomper(Vector3 from, Vector3 to, float duration, bool useStompEase, bool play = false)
+    private void Update()
     {
-        float elapsed = 0f;
+        float dt = Time.deltaTime;
+        _phaseElapsed += dt;
 
-        while (elapsed < duration)
+        switch (_phase)
         {
-            elapsed += Time.deltaTime;
-            float t = Mathf.Clamp01(elapsed / duration);
+            case CyclePhase.RestAndRecover:
+                if (restTime > 0f && recoverTime > 0f)
+                {
+                    _recoverElapsed += dt;
+                    float rt = Mathf.Clamp01(_recoverElapsed / recoverTime);
+                    stomper.localPosition = Vector3.LerpUnclamped(_slammedLocalPos, _startLocalPos, Mathf.SmoothStep(0f, 1f, rt));
+                }
+                else
+                {
+                    stomper.localPosition = _startLocalPos;
+                }
 
-            float curvedT = useStompEase ? stompEase.Evaluate(t) : Mathf.SmoothStep(0f, 1f, t);
-            stomper.localPosition = Vector3.LerpUnclamped(from, to, curvedT);
+                if (_phaseElapsed >= restTime)
+                {
+                    EnterWarnPhase();
+                }
+                break;
 
-            yield return null;
+            case CyclePhase.Warn:
+                if (_phaseElapsed >= warnTime)
+                {
+                    EnterStrikePhase();
+                }
+                break;
+
+            case CyclePhase.Strike:
+                float st = strikeTime > 0f ? Mathf.Clamp01(_phaseElapsed / strikeTime) : 1f;
+                stomper.localPosition = Vector3.LerpUnclamped(_startLocalPos, _slammedLocalPos, stompEase.Evaluate(st));
+
+                if (_phaseElapsed >= strikeTime)
+                {
+                    stomper.localPosition = _slammedLocalPos;
+                    if (fx != null) fx.Play();
+                    if (source != null && clip != null) source.PlayOneShot(clip);
+                    EnterRestPhase();
+                }
+                break;
         }
-
-        if(play)
-        {
-            fx.Play();
-            source.PlayOneShot(clip);
-        }
-        stomper.localPosition = to;
     }
 
-    void OnTriggerStay(Collider other)
+    private void EnterRestPhase()
+    {
+        _phase = CyclePhase.RestAndRecover;
+        _phaseElapsed = 0f;
+        _recoverElapsed = 0f;
+
+        if (_zone != null) _zone.enabled = false;
+        if (active != null) active.SetActive(false);
+        if (warning != null) warning.SetActive(false);
+    }
+
+    private void EnterWarnPhase()
+    {
+        _phase = CyclePhase.Warn;
+        _phaseElapsed = 0f;
+        stomper.localPosition = _startLocalPos;
+
+        if (warning != null) warning.SetActive(true);
+    }
+
+    private void EnterStrikePhase()
+    {
+        _phase = CyclePhase.Strike;
+        _phaseElapsed = 0f;
+
+        if (warning != null) warning.SetActive(false);
+        if (_zone != null) _zone.enabled = true;
+        if (active != null) active.SetActive(true);
+    }
+
+    private void OnTriggerStay(Collider other)
     {
         if (!other.TryGetComponent(out Health health) || !health.TakeDamage(damage)) return;
 
