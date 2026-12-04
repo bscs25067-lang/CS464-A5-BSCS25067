@@ -1,5 +1,5 @@
 # CS464 Assignment 05 · Abdullah Saeed · BSCS25067
-**Video (90–180 s):** [YouTube (unlisted) or Google Drive link]
+**Video (90–180 s):** [Google Drive](https://drive.google.com/file/d/1AAg54lHA5Rx8kSfDx6rmTICp9Y4c1BBr/view?usp=sharing)
 <p>
 <img src="Docs/level-1.png" width="320" alt="Level 1 in its own light">
 <img src="Docs/level-4.png" width="320" alt="Level 4 in its own light">
@@ -44,7 +44,7 @@
 2. **What my Animator Controller's parameter does, and why the swing is not in the script:** My Animator Controller exposes one `bool` parameter, `Open`, hashed once via `Animator.StringToHash("Open")` and written only inside `DoorController.SetOpen(bool)`. The script decides *when* state changes happen (pressing `E` within `3 m`, leaving range for `1.5 s`, or `LevelIntro`), while the controller owns *how* the hinge moves. Keeping the `92°` swing, `96.9°` overshoot curve, `0.08 s` blends, and frame-exact audio events inside clips lets me tune timing visually without recompiling C#.
 3. **What allocated in my Update, and what the fix was:** Three gameplay paths allocated memory every frame or cycle: `Spawner.Update()` called `Instantiate` to spawn coins while `Coin` called `Destroy` and started a `PopIn` coroutine with `new WaitForSeconds`, `Patrol.CanSee()` accessed `_player.tag` (allocating a managed string per raycast hit), and `Hazard` created `WaitForSeconds` and nested coroutines every stomp. I replaced `Instantiate`/`Destroy` with a `12`-coin `CoinPool`, swapped `PopIn` and `Hazard` to float timers, and changed `_player.tag` to `CompareTag("Player")`.
 4. **My worst frame before the fix: what it was, what caused it, what it became:** Before the fix, my worst gameplay frame hit `286.3 ms` (far past my `16.7 ms` 60 fps target), with `20.5 ms` average frames, `188` batches, and `10,215 B` allocated in one frame. Runtime `Spawner` `Instantiate`/`Destroy` plus `Coin` and `Hazard` coroutine allocations triggered a GC pause atop unbatched URP SSAO and shadow passes. After `CoinPool`, float timers, and static batching, gameplay dropped to `5.3 ms` average (`3.8 ms` live), `101` batches, and `0 B` GC.
-5. **What I cut, and why (Part D):** [one piece of polish left out on purpose, not one of Parts A–C, and the reason.]
+5. **What I cut, and why (Part D):** I deliberately cut an opening camera fly-through that would sweep from the door back to the player before enabling `SmoothCameraFollow`. Because my game tracks per-level speedrun records (`best1`–`best5`) and Part D requires immediate player movement, locking or detaching the camera for two seconds would obscure nearby hazards, break steering orientation on retries, and add extra camera-rig state without improving level readability over the sunrise and auto-opening door.
 ## Credits
 
 - Sound Effects — Kenney — [Kenney.nl](https://kenney.nl) — CC0

@@ -1677,18 +1677,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2275393552909182312, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 2507530200454944153, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483643
-      objectReference: {fileID: 0}
-    - target: {fileID: 3282323855460522133, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483643
-      objectReference: {fileID: 0}
     - target: {fileID: 6331778080900497443, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
       propertyPath: m_Name
       value: Hazard Area
@@ -1732,10 +1720,6 @@ PrefabInstance:
     - target: {fileID: 7175245347988037906, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7289583073423765633, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2850,18 +2834,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2275393552909182312, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 2507530200454944153, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483643
-      objectReference: {fileID: 0}
-    - target: {fileID: 3282323855460522133, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483643
-      objectReference: {fileID: 0}
     - target: {fileID: 6331778080900497443, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
       propertyPath: m_Name
       value: Hazard Area (1)
@@ -2905,10 +2877,6 @@ PrefabInstance:
     - target: {fileID: 7175245347988037906, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7289583073423765633, guid: 6bd0f758ec9c36e449d0b9beff527e02, type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
